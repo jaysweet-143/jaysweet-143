@@ -80,6 +80,16 @@ I work best with a clear head and a quiet workspace, delivering tidy code, reada
 - Leading small teams with Agile and Scrum practices
 
 ---
+## 🏅 Badges & Achievements
+
+<div align="center">
+  <a href="https://cloud.layer5.io/user/066ef739-7b39-44a8-b979-a9ea54e4a300?tab=badges&badge=first-design">
+    <img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" />
+  </a>
+  <br />
+  <sup><a href="https://badges.layer5.io">Get your own badge</a></sup>
+</div>
+
 
 ## 🤝 Let's Connect
 
