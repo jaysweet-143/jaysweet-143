@@ -80,6 +80,16 @@ I work best with a clear head and a quiet workspace, delivering tidy code, reada
 - Leading small teams with Agile and Scrum practices
 
 ---
+
+### 🌐 Open Source Contributions
+
+#### [Meshery](https://github.com) *(CNCF Incubating — Cloud Native Infrastructure Management)*
+- **Light-Mode Hyperlink Contrast & WCAG Accessibility ([PR #24575](https://github.com/pull/24575) — Merged):** Scoped light-mode content link styling (`--sidebar-text-color`), added underline and `:focus-visible` accessibility cues, and preserved `.btn-primary` CTA contrast across Meshery Docs (`docs/assets/scss/_elements.scss`).
+- **Contributing Documentation Improvements ([PR #24642](https://github.com/pull/24642) — Merged):** Fixed grammar, punctuation, and technical terminology in the *General Contribution Flow* guide (`docs/content/en/project/contributing/_index.md`).
+- **Meshery Playground & Kanvas:** Built and published a multi-component Kubernetes service design (`My First Web Service`) and earned the Layer5 **Design Pioneer** badge.
+
+---
+
 ## 🏅 Badges & Achievements
 
 <div align="center">
