@@ -23,7 +23,7 @@ I work best with a clear head and a quiet workspace, delivering tidy code, reada
 
 **What I am focused on right now**
 
-- 🔭 Building fault-tolerant data ingestion pipelines in Python
+- 🔭 Building cloud-automated ELT pipelines (Python, DuckDB, PostgreSQL)
 - 🧠 Strengthening my understanding of algorithms and search optimisation
 - 🗂️ Practising Agile and Scrum through the Google Project Management track
 - 🎯 Working toward scalable data architectures for high-volume transaction data
@@ -40,6 +40,9 @@ I work best with a clear head and a quiet workspace, delivering tidy code, reada
 ![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=4DABCF)
 ![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![DuckDB](https://img.shields.io/badge/DuckDB-0d1117?style=for-the-badge&logo=duckdb&logoColor=FFF000)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Parquet](https://img.shields.io/badge/Parquet-0d1117?style=for-the-badge&logo=apacheparquet&logoColor=50ABF1)
 
 **Tools and Workflow**
 
@@ -47,6 +50,8 @@ I work best with a clear head and a quiet workspace, delivering tidy code, reada
 ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![pytest](https://img.shields.io/badge/pytest-0d1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
 
 **Methodologies**
 
@@ -62,6 +67,8 @@ I work best with a clear head and a quiet workspace, delivering tidy code, reada
 
 | Project | What it does | Highlights |
 | :-- | :-- | :-- |
+| **Retail ELT Medallion Pipeline - `retail-elt-pipeline`** | Automated Bronze → Silver → Gold ELT pipeline ingesting retail cart data via Python, transforming it with DuckDB SQL into Parquet, and loading it via idempotent UPSERT into Neon Serverless PostgreSQL (`gold_user_spend_summary` analytical view). | Built a CI/CD quality gate with `pytest` and GitHub Actions that validates schemas before database writes on a daily 06:00 UTC schedule. |
+| **Daily Automations CLI Toolkit - `daily-automations`** | Lightweight command-line utilities (`clean_sheet.py` and `notes_to_tasks.py`) built with Python, DuckDB, and Pandas to automate CSV/Excel cleaning, data profiling, and Jira/Trello task extraction from Markdown notes. | Standardizes messy headers to `snake_case`, outputs null statistics and `.xlsx`/`.csv` reports, and exports prioritized Jira/Trello CSV imports with built-in `--demo` modes. |
 | Power-of-Two Max Heap - 'walmart-advanced-software-engineering-job-simulation' (`PowerOfTwoMaxHeap.java`) | Implements a high-throughput, array-backed d-ary priority queue where every parent node has \(2^{x}\) children, designed to eliminate ingestion bottlenecks in high-volume shipping and event-streaming systems. It dynamically configures the tree's branching factor at instantiation and manages priority ordering through contiguous index arithmetic (insert and popMax) without object pointer overhead. | Engineered single-cycle bitwise left-shifting (1 << branchingPower) and long intermediate casting to prevent 32-bit integer overflow when benchmarking extreme branching exponents. Built defensive boundary checks to handle empty heap states, single-element removals, and partial child blocks without off-by-one errors. Learnt how flattening tree depth accelerates high-frequency write operations at the trade-off of wider scan loops during maximum extraction. |
 | **'XX' Global Telemetry Engine - 'XX_telemetry'** (`ingest_shield.py`, `telemetry_bench.py`, `metrics_manifest.txt`)| Processes continuous, high-volume event streams using defensive data governance filters modeled after Google Site Reliability Engineering patterns. It automatically repairs missing regional parameters with unassigned-edge tracking flags and routes corrupted records into an isolated Dead Letter Queue without halting ingestion. | Engineered a live latency monitor that tracks system response times and flags service level agreement breaches when performance slows past 100ms. Implemented an automated file-writing layer that outputs a metrics manifest log detailing total events processed and system health status. Learnt that  real-world pipelines require automated alerting monitors so data transformations can run completely unattended without dropping tracking records. |
 | **Inbound File Router** (`data_router.py`) | Checks incoming data batches and runs structural validation before ingestion | Safe key lookups with `.get()` so missing fields no longer crash the run |
@@ -75,9 +82,9 @@ I work best with a clear head and a quiet workspace, delivering tidy code, reada
 
 ## 🌱 Currently Learning
 
-- Designing and maintaining production-grade data pipelines
-- SQL performance and schema design
-- Leading small teams with Agile and Scrum practices
+- Cloud-automated ELT pipelines with CI/CD quality gates
+- DuckDB and PostgreSQL analytics, SQL performance and schema design
+- Open-source collaboration and leading small teams with Agile and Scrum
 
 ---
 
